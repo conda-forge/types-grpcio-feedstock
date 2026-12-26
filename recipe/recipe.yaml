@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.86.1.20261217"
+  version: "1.86.1.20261226"
 
 package:
   name: types-grpcio
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-grpcio/types_grpcio-${{ version }}.tar.gz
-  sha256: 7b3a2e1bbaacb8793574d180e0667739c882066101347c181d13ea9524d3f982
+  sha256: 626900bea9a42dfa721232d623379582dda1bdb494c8f82426763ce7adba3019
 
 build:
   number: 0
